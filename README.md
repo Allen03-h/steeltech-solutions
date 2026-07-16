@@ -4,7 +4,7 @@ A professional, international, and tech-forward corporate showcase website for a
 
 ## Live Site
 
-https://Allen03-h.github.io/steeltech-solutions
+https://allen03-h.github.io/steeltech-solutions
 
 ## Features
 
